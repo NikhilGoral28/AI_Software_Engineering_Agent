@@ -1,0 +1,50 @@
+/* Add CSS styles for the calculator */
+
+/* Define CSS classes for different components */
+.calculator {
+  width: 300px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.display {
+  width: 100%;
+  height: 40px;
+  margin-bottom: 20px;
+  background-color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 24px;
+  font-weight: bold;
+  text-align: right;
+}
+
+.button {
+  width: 60px;
+  height: 60px;
+  margin: 5px;
+  background-color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #ccc;
+}
+
+.operator {
+  background-color: #ff9900;
+  color: #fff;
+}
+
+.operator:hover {
+  background-color: #ffad33;
+}
